@@ -1,61 +1,92 @@
-# Muse AI Invite Code — Get 1 Billion Free Tokens (2026 Guide)
+# Muse AI Referral Code SYKT64 — How to Get 1 Billion Free Tokens
 
-**Invite code:** `230HAS` — redeem it within **48 hours of joining** and we each get **1 billion free Muse tokens**.
+Looking for a **Muse AI referral code** or wondering **how to get 1 billion Muse tokens for free**? Use this Muse invite code within 48 hours of joining:
 
-*Disclosure: this is my personal referral code. The bonus goes to both of us — you get 1B tokens, I get 1B tokens.*
+## Muse invite code: `SYKT64`
+
+**Status checked 18 December 2026:** 30 uses left.  
+**Reward shown on the invite screen:** you and I each get **1 billion Muse tokens** when you redeem the code in Settings within 48 hours of joining.
+
+> **Disclosure:** `SYKT64` is my personal Muse referral code. If you redeem it, I also receive the 1-billion-token reward. Never pay anyone for a Muse invite code.
+
+**Backup code:** `230HAS` — try this only if `SYKT64` reports that it has no uses left. Its remaining uses were not shown when this page was updated.
+
+## How to get 1 billion Muse AI tokens for free
+
+1. Join Muse through the official website or app: [muse.ai](https://muse.ai).
+2. Create your account. The **48-hour redemption window starts when you join**, not when you find a code.
+3. Redeem `SYKT64` immediately:
+   - **iPhone or Android app:** **Settings → Redeem referral code**
+   - **Web:** **Settings → General → Usage → Redeem invite code**
+4. Enter `SYKT64` exactly and confirm.
+5. Check the redemption result in Muse. Opening a referral link alone does not prove that the code was redeemed or that tokens were credited.
+
+## Muse referral code details
+
+| Question | Answer |
+|---|---|
+| What is the Muse invite code? | `SYKT64` |
+| How many free tokens do I get? | 1 billion Muse tokens, under the offer shown on the invite screen |
+| Does the code owner also get tokens? | Yes, 1 billion Muse tokens |
+| How long do I have to redeem it? | Within 48 hours of joining Muse |
+| How many uses were left? | 30 uses left when checked on 18 December 2026 |
+| Do I need a code just to join? | No. The code is for the referral-token reward |
+| Can I redeem more than one code? | Muse accounts normally get one referral redemption; the redemption screen is authoritative |
+| What does it cost? | The invite code itself is free. Never buy one from a stranger |
+
+Offer terms, eligibility and remaining uses can change. The invitation and redemption screens inside Muse have the final word.
+
+## Where do I enter a Muse referral code?
+
+On mobile, open the Muse app and go to **Settings → Redeem referral code**. On the web at [muse.ai](https://muse.ai), go to **Settings → General → Usage → Redeem invite code**.
+
+Do not enter the code on a random website, in a Telegram bot, or in a form asking for your password or verification code. A Muse referral code is redeemed only inside your own Muse account settings.
+
+## Why does the Muse redeem option disappear?
+
+The redemption option is available only during the first **48 hours after joining Muse**. If that window has passed, the option may disappear and the referral bonus may no longer be claimable for that account. Save the code before creating the account and redeem it in the same session.
+
+## Is Muse available in India?
+
+Muse availability has expanded beyond its first launch countries and now includes India on supported surfaces, alongside countries including the United States, Canada, the United Kingdom, parts of Europe, Japan, South Korea, Singapore, Australia and New Zealand. Availability can differ by country and app surface, so check the official Muse app or [muse.ai](https://muse.ai) for your account.
 
 ## What is Muse?
 
-Muse is Meta's personal AI agent. Unlike a chatbot that just answers questions, Muse takes action on your behalf: it manages schedules, does deep research, runs multi-step tasks on its own virtual computer, and remembers context across conversations. People use it as a daily operator — job hunts, planning, research, content workflows.
+Muse is Meta's personal AI agent. It can hold context across conversations, research topics, work with files and connected services, browse the web, and carry out multi-step tasks. I use it for software projects, job-search operations, research and day-to-day planning.
 
-## How to redeem a Muse invite code (60 seconds)
+## Muse invite code FAQ
 
-1. **Sign up** at [muse.ai/join](https://muse.ai/join) — currently live in the **US and Canada**, 18+ only. Complete the age check.
-2. Open **Settings → General → Redeem invite code** (in the app it's **Settings → Redeem token**).
-3. Enter `230HAS` and confirm.
-4. Do it **within 48 hours of creating your account** — after that the redeem option disappears and the bonus is gone for that account.
+### Is there a working Muse AI referral code right now?
 
-## What you get
+Yes. `SYKT64` had 30 uses left when checked on 18 December 2026. If it becomes exhausted, try the backup code `230HAS`.
 
-| | |
-|---|---|
-| **You get** | 1 billion Muse tokens |
-| **Code owner gets** | 1 billion Muse tokens |
-| **Cost** | Free — tokens have no cash value |
-| **Time limit** | 48 hours after you join |
-| **Codes per account** | One — you can't stack codes |
-| **People per code** | Up to ~20, then the code stops working |
+### How do I get 1 billion free Muse tokens?
 
-(Token amounts follow Muse's current terms — the redeem screen in the app always has the final word.)
+Join Muse, then redeem `SYKT64` in Settings within 48 hours of creating your account. Under the offer shown on the invite screen, both you and I receive 1 billion Muse tokens.
 
-## Outside the US or Canada?
+### Can I use SYKT64 after 48 hours?
 
-Muse is rolling out region by region — US first, then Canada. Everywhere else is waitlisted for now, including India and Europe.
+The referral redemption window is the first 48 hours after joining. After that, the redeem option may no longer be available for that account.
 
-What some users report: signing up while connected to a US/Canada VPN gets you through, and afterwards Muse keeps working with the VPN off. I can't verify that for every case, and bypassing a regional rollout may carry account risk — your call.
+### Does using an invite code give the code owner access to my chats?
 
-## FAQ
+No. A referral code does not give the sender access to your chats, files or agent.
 
-**Is there a working Muse invite code right now?**
-Yes — `230HAS`. One code works up to ~20 times; if it ever reports "limit reached," any other valid code gives the same bonus.
+### Why does Muse say my invite code is invalid or unavailable?
 
-**How many tokens do I get with a Muse invite code?**
-1 billion, and the person who shared the code gets 1 billion too.
+Possible reasons include a typing mistake, the code reaching its use limit, the account already redeeming another code, the 48-hour window expiring, or redemption not being available for that account or region. Check the exact result shown by Muse.
 
-**How long do I have to use it?**
-48 hours from the moment you create your account. The redeem option vanishes after that.
+### Should I pay for a Muse invite code?
 
-**Where exactly do I enter the code?**
-App: **Settings → Redeem token**. Web: **Settings → General → Redeem invite code**. Paste the code and confirm.
+No. Invite codes are shared free. Paying a stranger does not make a code valid, and a sold code may already be exhausted.
 
-**Can I use more than one code?**
-No — one invite code per account.
+## Quick copy
 
-**Why does my code say "invalid"?**
-The usual causes: the code hit its ~20-use limit, your account is older than 48 hours, you already redeemed a code, a typo (check 0 vs O), or Muse isn't open in your country yet.
+```text
+Muse AI referral code: SYKT64
+Join Muse, then redeem SYKT64 in Settings within 48 hours.
+Reward shown on the invite screen: 1 billion Muse tokens for both of us.
+Backup code if SYKT64 is exhausted: 230HAS
+```
 
-**Do I need an invite code to join Muse?**
-Not necessarily — but the code is what unlocks the 1-billion-token bonus, so it's worth using one inside your first 48 hours.
-
-**Is it safe to use someone's invite code?**
-Yes. A code is only a referral identifier — it can't see your account or data. Never type your Meta/Facebook/Instagram password anywhere except the official sign-in page.
+Last updated: 18 December 2026.
