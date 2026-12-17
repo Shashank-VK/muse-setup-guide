@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shashank-vk.github.io/muse-setup-guide/sitemap.xml
