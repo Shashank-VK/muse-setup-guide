@@ -16,7 +16,7 @@ So far it's built me 5 portfolio projects from scratch (a voice AI agent, a RAG 
 
 Muse is live in the US and Canada right now (I'm in India, so I'm on the waitlist). If you're signing up, here's my invite code:
 
-**`230HAS`**
+**`WG8X0A`**
 
 Redeem it in the app under **Settings → Redeem token** (within 48 hours of joining), or on the web at **Settings → General → Usage → Redeem invite code**. We each get **1 billion free tokens**.
 
